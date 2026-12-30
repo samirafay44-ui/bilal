@@ -1,0 +1,265 @@
+:root {
+  --paper: #f6f1e7;
+  --ink: #1c1915;
+  --muted: #5c5348;
+  --line: #e2d8c8;
+  --accent: #8c3a2f;
+  --card: #fffdf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Source Sans 3", Georgia, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 8vw;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  background: rgba(246, 241, 231, 0.92);
+  backdrop-filter: blur(8px);
+}
+
+.logo {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1.25rem;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+main {
+  padding: 0 8vw 4rem;
+}
+
+.hero {
+  padding: 5rem 0 4rem;
+  max-width: 40rem;
+}
+
+.eyebrow {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: var(--accent);
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+h1, h2, h3 {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 500;
+  line-height: 1.15;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  letter-spacing: -0.02em;
+}
+
+.lede {
+  font-size: 1.15rem;
+  color: var(--muted);
+  max-width: 36rem;
+}
+
+.button {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--paper);
+  text-decoration: none;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.8rem 1.4rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--accent);
+}
+
+.section-head {
+  margin-bottom: 1.5rem;
+}
+
+.section-head p,
+.about p,
+.visit p {
+  color: var(--muted);
+}
+
+h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  margin-bottom: 0.4rem;
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.85rem;
+}
+
+.cover {
+  height: 180px;
+  border-radius: 8px;
+  display: flex;
+  align-items: flex-end;
+  padding: 0.85rem;
+  margin-bottom: 0.85rem;
+  color: #fffdf8;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.15rem;
+}
+
+.cover-ink { background: #243044; }
+.cover-clay { background: #a35a3a; }
+.cover-forest { background: #2f4a3c; }
+.cover-gold { background: #8a6a2f; color: #fff8e8; }
+.cover-plum { background: #5c3048; }
+.cover-sea { background: #2d5a66; }
+.cover-rust { background: #7a3e32; }
+.cover-moss { background: #4d5c32; }
+
+.card h3 {
+  font-size: 1.05rem;
+}
+
+.author {
+  margin: 0.2rem 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.price {
+  margin: 0.35rem 0 0;
+  font-weight: 600;
+}
+
+.about,
+.visit {
+  margin-top: 4.5rem;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.facts {
+  list-style: none;
+  margin: 0;
+  padding: 1.25rem 1.4rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.facts li + li {
+  margin-top: 0.7rem;
+}
+
+.phone {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.note {
+  display: grid;
+  gap: 0.85rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  font: inherit;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid var(--accent);
+  border-color: transparent;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 1.25rem 8vw 2rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 720px) {
+  .site-header {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: flex-start;
+  }
+
+  .hero {
+    padding-top: 3rem;
+  }
+
+  .about,
+  .visit {
+    grid-template-columns: 1fr;
+  }
+}

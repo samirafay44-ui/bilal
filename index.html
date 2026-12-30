@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page &amp; Spine — Book Shop</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">Page &amp; Spine</a>
+    <nav>
+      <a href="#books">Books</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Independent bookshop · since 1998</p>
+      <h1>Stories worth staying in for.</h1>
+      <p class="lede">
+        A small shop of novels, essays, and children’s books, chosen by hand
+        and stacked on wooden shelves. Come browse, or order a title and we’ll
+        have it waiting at the counter.
+      </p>
+      <a class="button" href="#books">Browse the shelves</a>
+    </section>
+
+    <section id="books" class="books">
+      <div class="section-head">
+        <h2>On the table this week</h2>
+        <p>Eight titles our staff keep recommending.</p>
+      </div>
+
+      <ul class="grid">
+        <li class="card">
+          <div class="cover cover-ink">
+            <span>The Quiet Harbor</span>
+          </div>
+          <h3>The Quiet Harbor</h3>
+          <p class="author">Mira Ellison</p>
+          <p class="price">$18</p>
+        </li>
+        <li class="card">
+          <div class="cover cover-clay">
+            <span>Salt &amp; Paper</span>
+          </div>
+          <h3>Salt &amp; Paper</h3>
+          <p class="author">Jonah Reed</p>
+          <p class="price">$16</p>
+        </li>
+        <li class="card">
+          <div class="cover cover-forest">
+            <span>Under the Cedar</span>
+          </div>
+          <h3>Under the Cedar</h3>
+          <p class="author">Asha Kapoor</p>
+          <p class="price">$22</p>
+        </li>
+        <li class="card">
+          <div class="cover cover-gold">
+            <span>Letters Home</span>
+          </div>
+          <h3>Letters Home</h3>
+          <p class="author">Elena Voss</p>
+          <p class="price">$14</p>
+        </li>
+        <li class="card">
+          <div class="cover cover-plum">
+            <span>Night Market</span>
+          </div>
+          <h3>Night Market</h3>
+          <p class="author">Kenji Sato</p>
+          <p class="price">$19</p>
+        </li>
+        <li class="card">
+          <div class="cover cover-sea">
+            <span>Small Atlas</span>
+          </div>
+          <h3>Small Atlas</h3>
+          <p class="author">Nora Blake</p>
+          <p class="price">$24</p>
+        </li>
+        <li class="card">
+          <div class="cover cover-rust">
+            <span>The Last Tram</span>
+          </div>
+          <h3>The Last Tram</h3>
+          <p class="author">Owen Hart</p>
+          <p class="price">$17</p>
+        </li>
+        <li class="card">
+          <div class="cover cover-moss">
+            <span>Garden Notes</span>
+          </div>
+          <h3>Garden Notes</h3>
+          <p class="author">Lila Chen</p>
+          <p class="price">$15</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" class="about">
+      <div>
+        <h2>A shop, not a warehouse.</h2>
+        <p>
+          Page &amp; Spine is one room, two cats, and a staff who actually read
+          the books they sell. We special-order anything we don’t have, wrap
+          gifts for free, and keep a corner chair for anyone who wants to
+          read a first chapter before they buy.
+        </p>
+      </div>
+      <ul class="facts">
+        <li><strong>Open</strong> Tue–Sun, 10–6</li>
+        <li><strong>Closed</strong> Mondays</li>
+        <li><strong>Kids’ hour</strong> Saturdays at 11</li>
+        <li><strong>Orders</strong> Ready in 2–4 days</li>
+      </ul>
+    </section>
+
+    <section id="visit" class="visit">
+      <div>
+        <h2>Come in, or send a note.</h2>
+        <p>14 Willow Lane, Maple Street. We’ll hold a book under your name.</p>
+        <p class="phone">hello@pagendspine.example · (555) 014-2290</p>
+      </div>
+      <form class="note" action="#" method="post">
+        <label>
+          Name
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          What are you looking for?
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button class="button" type="submit">Send a note</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Page &amp; Spine · books, tea, and a quiet corner.</p>
+  </footer>
+</body>
+</html>
